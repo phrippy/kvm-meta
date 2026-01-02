@@ -1,0 +1,17 @@
+pkgbase = kvm-meta
+	pkgdesc = Meta package for KVM/QEMU virtualization stack on Arch Linux
+	pkgver = 1.0
+	pkgrel = 1
+	url = https://wiki.archlinux.org/title/KVM
+	arch = any
+	license = GPL
+	depends = qemu-full
+	depends = libvirt
+	depends = virt-manager
+	depends = dnsmasq
+	depends = bridge-utils
+	depends = ebtables
+	depends = iptables-nft
+	provides = kvm-stack
+
+pkgname = kvm-meta
