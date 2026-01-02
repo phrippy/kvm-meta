@@ -2,7 +2,7 @@
 
 pkgname=kvm-meta
 pkgver=1.0
-pkgrel=1
+pkgrel=2
 pkgdesc="Meta package for KVM/QEMU virtualization stack on Arch Linux"
 arch=(any)
 url="https://wiki.archlinux.org/title/KVM"

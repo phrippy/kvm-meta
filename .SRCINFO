@@ -1,7 +1,7 @@
 pkgbase = kvm-meta
 	pkgdesc = Meta package for KVM/QEMU virtualization stack on Arch Linux
 	pkgver = 1.0
-	pkgrel = 1
+	pkgrel = 2
 	url = https://wiki.archlinux.org/title/KVM
 	arch = any
 	license = GPL
